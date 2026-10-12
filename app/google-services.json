@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "365395212343",
+    "firebase_url": "https://canopy-8caeb-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "canopy-8caeb",
+    "storage_bucket": "canopy-8caeb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:365395212343:android:52121e611c6d78989fe7b2",
+        "android_client_info": {
+          "package_name": "com.ipt.canopy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "365395212343-hkabkgsu86324upjvmo1b17f9ju2h9i5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiJ_D4rc0R0QJfGSsXdnU0n2fzrTfVutM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "365395212343-hkabkgsu86324upjvmo1b17f9ju2h9i5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
